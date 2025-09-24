@@ -1,0 +1,53 @@
+.container{
+
+    text-align: center;
+}
+
+.title{
+    margin-top: 20px;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title span
+{
+    color: #33d2faff;
+}
+.reset{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #33d2faff;
+    color: white;
+    cursor: pointer;
+}
+.boxes{
+    display: flex;
+    height: 180px;
+    width: 180px;
+    background-color: #12262bff;
+    border : 3px solid black;
+    cursoer: pointer;
+
+}
+
+.Board{
+    height: 600px;
+    width: 564px;
+    display: flex;
+    margin: auto;
+}
+
+.boxes img{
+    margin:50px 50px;
+
+}
+.title img{
+    padding:20px 20px;
+    height: 50px;
+
+}
